@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## `users`
+## `Users`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
@@ -14,33 +14,70 @@
 + index on `username, unique: true`
 + index on `email, unique: true`
 + index on `session_token, unique: true`
-+ `has_many chirps`
-+ `has_many likes`
++ `has_many reviews`
++ `has_many favorites`
   
-## `chirps`
+## `Products`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
-| `body`               | string    | not null                       |
-| `author_id`          | integer   | not null, indexed, foreign key |
+| `name`               | string    | not null                       |
+| `description`        | string    | not null                       |
+| `price`              | float     | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
+| `category`           | string    | not null                       |
+| `style_code`         | string    | not null                       |
+| `rating`             | integer   | not null                       |
+| `size_fit`           | string    | not null                       |
 
-+ `author_id` references `users`
-+ index on `author_id`
-+ `belongs_to author`
++ `has_many` reviews
+
   
-## `likes`
+## `Cart_Items`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `user_id`         | bigint    | not null, indexed, foreign key |
-| `chirp_id`        | integer   | not null, indexed, foreign key |             
+| `user_id`         | integer   | not null, indexed, foreign key | 
+| `product_id`      | int       | not null, indexed, foreign key |
+| `quantity`        | int       | not null                       |
+| `options`         | string    | not null                       |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `user_id` references `users`  
-+ `chirp_id` references `chirps`
-+ index on `[:chirp_id, :user_id], unique: true`
-+ `belongs_to chirp`
-+ `belongs_to user`
++ `belongs_to` a `user`  
++ `belongs_to` a `product`  
++ `product_id` references `product`
++ `user_id references `users`
+
+## `Reviews`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | bigint    | not null, primary key          |
+| `body`            | text      | not null                       |
+| `product_id`      | integer   | not null, indexed, foreign key |                
+| `rating`          | integer   | not null                       |
+| `author_id`       | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `belongs_to` a `author` // user  
++ `belongs_to` a `product`  
++ `author_id references `users`
++ `product_id` references `product`
++ index on `author_id`
++ index on `product_id`
+
+## `Favorites`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | bigint    | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |  
+| `product_id`      | integer   | not null, indexed, foreign key |                
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `user_id references `users`
++ `product_id` references `product`
++ `belongs_to` a `product`  
++ `belongs_to` a `user`  
