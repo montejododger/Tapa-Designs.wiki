@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## `Users`
+## `users`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
@@ -17,7 +17,7 @@
 + `has_many` - `reviews`
 + `has_many` - `favorites`
   
-## `Products`
+## `products`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | bigint    | not null, primary key          |
@@ -34,7 +34,7 @@
 + `has_many` - `reviews`
 
   
-## `Cart_Items`
+## `cart_items`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
@@ -50,7 +50,7 @@
 + `product_id` references a `product`
 + `user_id` references a `users`
 
-## `Reviews`
+## `reviews`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
@@ -68,7 +68,7 @@
 + `index` on `author_id`
 + `index` on `product_id`
 
-## `Favorites`
+## `favorites`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
