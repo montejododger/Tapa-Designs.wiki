@@ -20,7 +20,7 @@ Tapa Design, a Topo Design clone, is an e-commerce website.  At Tapa Designs, we
    + Logged in users can edit existing reviews
 
 ### 5. Favorites (06/26, 2 day)
-    + Logged in users can favorite items
+   + Logged in users can favorite items
 
 ### 6. Search Items (06/27, 1.5 day)
    + Users can search for items through text to see results for that item
