@@ -27,14 +27,17 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 | `category`           | string    | not null                       |
-| `style_code`         | string    | not null                       |
+| `style_code`         | string    | not null // unique/indexed ?
 | `rating`             | integer   | not null                       |
 | `size_fit`           | string    | not null                       |
 
+
+
 + `has_many` - `reviews`
++ `has_many` - `carts`
 
   
-## `cart_items`
+## `cart_items` `JOIN`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
@@ -45,12 +48,12 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `belongs_to` a `user`  
-+ `belongs_to` a `product`  
-+ `product_id` references a `product`
-+ `user_id` references a `users`
++ `belongs_to` - `user`  
++ `belongs_to` - `product`  
++ `product_id` references `product`
++ `user_id` references `users`
 
-## `reviews`
+## `reviews` `JOIN`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
@@ -61,14 +64,14 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `belongs_to` a `author` // user  
-+ `belongs_to` a `product`  
++ `belongs_to` - `author` // user  
++ `belongs_to` - `product`  
 + `author_id` references `users`
 + `product_id` references `product`
 + `index` on `author_id`
 + `index` on `product_id`
 
-## `favorites`
+## `favorites` `JOIN`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
@@ -79,5 +82,5 @@
 
 + `user_id` references `users`
 + `product_id` references `product`
-+ `belongs_to` a `product`  
-+ `belongs_to` a `user`  
++ `belongs_to` - `product`  
++ `belongs_to` - `user`  
