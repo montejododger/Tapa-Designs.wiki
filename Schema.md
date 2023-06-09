@@ -14,7 +14,7 @@
 
 + `index` on `email, unique: true`
 + `index` on `session_token, unique: true`
-+ `has_many` - `carts`
++ `has_many` - `cart_items`
 + `has_many` - `reviews`
 + `has_many` - `favorites`
   
@@ -34,7 +34,7 @@
 
 + `index` on `style_code, unique: true`
 + `has_many` - `reviews`
-+ `has_many` - `carts`
++ `has_many` - `cart_items`
 
   
 ## `cart_items` `JOIN`
