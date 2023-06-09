@@ -14,6 +14,7 @@
 + `index` on `username, unique: true`
 + `index` on `email, unique: true`
 + `index` on `session_token, unique: true`
++ `has_many` - `carts
 + `has_many` - `reviews`
 + `has_many` - `favorites`
   
@@ -24,20 +25,19 @@
 | `name`               | string    | not null                       |
 | `description`        | string    | not null                       |
 | `price`              | float     | not null                       |
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
 | `category`           | string    | not null                       |
-| `style_code`         | string    | not null // unique/indexed ?
+| `style_code`         | string    | not null // unique/indexed ?   |
 | `rating`             | integer   | not null                       |
 | `size_fit`           | string    | not null                       |
-
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
 
 
 + `has_many` - `reviews`
 + `has_many` - `carts`
 
   
-## `cart_items` `JOIN`
+## `cart` `JOIN`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
@@ -58,8 +58,8 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
 | `body`            | text      | not null                       |
-| `product_id`      | integer   | not null, indexed, foreign key |                
 | `rating`          | integer   | not null                       |
+| `product_id`      | integer   | not null, indexed, foreign key |                
 | `author_id`       | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
