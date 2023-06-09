@@ -37,7 +37,7 @@
 + `has_many` - `carts`
 
   
-## `carts` `JOIN`
+## `cart_items` `JOIN`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
@@ -53,7 +53,7 @@
 + `belongs_to` - `user`  
 + `belongs_to` - `product`  
 + `user_id` references `users`
-+ `product_id` references `product`
++ `product_id` references `products`
 
 
 ## `reviews` `JOIN`
@@ -72,7 +72,7 @@
 + `belongs_to` - `user`
 + `belongs_to` - `product`  
 + `user_id` references `users`
-+ `product_id` references `product`
++ `product_id` references `products`
 
 ## `favorites` `JOIN`
 | column name       | data type | details                        |
