@@ -4,18 +4,18 @@
     users:{
             1:{
                 id: 1,
-                email: 'kyle@hotmail.com',
-                name: 'Kyle McKyle'
+                email: 'blah@aol.com',
+                name: 'Blah Blahhh'
               },
             2:{
                 id: 2,
                 email: 'someone2@hotmail.com',
-                name: 'Amin Aminerseen'
+                name: 'Who Whoseen'
               },
             3:{
                 id: 3,
-                email: 'gilfoyle@hotmail.com',
-                name: 'Jim Jimbo'
+                email: 'someone5@gmail.com',
+                name: 'Tea Tea'
               }
           },
     products:{
