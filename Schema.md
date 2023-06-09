@@ -11,11 +11,11 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `username, unique: true`
-+ index on `email, unique: true`
-+ index on `session_token, unique: true`
-+ `has_many reviews`
-+ `has_many favorites`
++ `index` on `username, unique: true`
++ `index` on `email, unique: true`
++ `index` on `session_token, unique: true`
++ `has_many` - `reviews`
++ `has_many` - `favorites`
   
 ## `Products`
 | column name          | data type | details                        |
@@ -31,7 +31,7 @@
 | `rating`             | integer   | not null                       |
 | `size_fit`           | string    | not null                       |
 
-+ `has_many` reviews
++ `has_many` - `reviews`
 
   
 ## `Cart_Items`
@@ -47,8 +47,8 @@
 
 + `belongs_to` a `user`  
 + `belongs_to` a `product`  
-+ `product_id` references `product`
-+ `user_id references `users`
++ `product_id` references a `product`
++ `user_id` references a `users`
 
 ## `Reviews`
 | column name       | data type | details                        |
@@ -63,10 +63,10 @@
 
 + `belongs_to` a `author` // user  
 + `belongs_to` a `product`  
-+ `author_id references `users`
++ `author_id` references `users`
 + `product_id` references `product`
-+ index on `author_id`
-+ index on `product_id`
++ `index` on `author_id`
++ `index` on `product_id`
 
 ## `Favorites`
 | column name       | data type | details                        |
@@ -77,7 +77,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `user_id references `users`
++ `user_id` references `users`
 + `product_id` references `product`
 + `belongs_to` a `product`  
 + `belongs_to` a `user`  
