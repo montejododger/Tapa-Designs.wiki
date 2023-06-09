@@ -12,6 +12,7 @@
 | `updated_at`      | datetime  | not null                  |
 
 
+
 + `index` on `email, unique: true`
 + `index` on `session_token, unique: true`
 + `has_many` - `cart_items`
@@ -52,8 +53,8 @@
 + `index` on `product_id`
 + `belongs_to` - `user`  
 + `belongs_to` - `product`  
-+ `user_id` references `users`
-+ `product_id` references `products`
++ `user_id` references `users` `foreign_key`
++ `product_id` references `products` `foreign_key`
 
 
 ## `reviews` `JOIN`
@@ -71,8 +72,8 @@
 + `index` on `product_id`
 + `belongs_to` - `user`
 + `belongs_to` - `product`  
-+ `user_id` references `users`
-+ `product_id` references `products`
++ `user_id` references `users` `foreign_key`
++ `product_id` references `products` `foreign_key`
 
 ## `favorites` `JOIN`
 | column name       | data type | details                        |
@@ -87,5 +88,5 @@
 + `index` on `product_id`
 + `belongs_to` - `product`  
 + `belongs_to` - `user`  
-+ `user_id` references `users`
-+ `product_id` references `product`
++ `user_id` references `users` `foreign_key`
++ `product_id` references `product` `foreign_key`
