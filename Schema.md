@@ -11,7 +11,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ `index` on `username, unique: true`
+
 + `index` on `email, unique: true`
 + `index` on `session_token, unique: true`
 + `has_many` - `carts`
@@ -26,13 +26,13 @@
 | `description`        | string    | not null                       |
 | `price`              | float     | not null                       |
 | `category`           | string    | not null                       |
-| `style_code`         | string    | not null indexed, unique       | ? should this be letters or number or both
+| `style_code`         | string    | not null indexed, unique       |
 | `rating`             | integer   | not null                       |
 | `size_fit`           | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-
++ `index` on `style_code, unique: true`
 + `has_many` - `reviews`
 + `has_many` - `carts`
 
@@ -48,10 +48,13 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
++ `index` on `user_id, unique: true`
++ `index` on `product_id, unique: true`
 + `belongs_to` - `user`  
 + `belongs_to` - `product`  
-+ `product_id` references `product`
 + `user_id` references `users`
++ `product_id` references `product`
+
 
 ## `reviews` `JOIN`
 | column name       | data type | details                        |
@@ -64,12 +67,12 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
++ `index` on `user_id`
++ `index` on `product_id`
 + `belongs_to` - `user`
 + `belongs_to` - `product`  
-+ `author_id` references `users`
++ `user_id` references `users`
 + `product_id` references `product`
-+ `index` on `author_id`
-+ `index` on `product_id`
 
 ## `favorites` `JOIN`
 | column name       | data type | details                        |
@@ -80,7 +83,9 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `user_id` references `users`
-+ `product_id` references `product`
++ `index` on `user_id`
++ `index` on `product_id`
 + `belongs_to` - `product`  
 + `belongs_to` - `user`  
++ `user_id` references `users`
++ `product_id` references `product`
