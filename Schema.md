@@ -26,7 +26,7 @@
 | `description`        | string    | not null                       |
 | `price`              | float     | not null                       |
 | `category`           | string    | not null                       |
-| `style_code`         | string    | not null // unique/indexed ?   |
+| `style_code`         | int       | not null indexed, unique       | ? should this be letters or number or both
 | `rating`             | integer   | not null                       |
 | `size_fit`           | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
@@ -41,8 +41,8 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `user_id`         | integer   | not null, indexed, foreign key | 
-| `product_id`      | int       | not null, indexed, foreign key |
+| `user_id`         | bigint    | not null, indexed, foreign key | 
+| `product_id`      | bigint    | not null, indexed, foreign key |
 | `quantity`        | int       | not null                       |
 | `options`         | string    | not null                       |             
 | `created_at`      | datetime  | not null                       |
@@ -59,8 +59,8 @@
 | `id`              | bigint    | not null, primary key          |
 | `body`            | text      | not null                       |
 | `rating`          | integer   | not null                       |
-| `product_id`      | integer   | not null, indexed, foreign key |                
-| `author_id`       | integer   | not null, indexed, foreign key |             
+| `product_id`      | bigint    | not null, indexed, foreign key |                
+| `author_id`       | bigint    | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -75,8 +75,8 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `user_id`         | integer   | not null, indexed, foreign key |  
-| `product_id`      | integer   | not null, indexed, foreign key |                
+| `user_id`         | bigint    | not null, indexed, foreign key |  
+| `product_id`      | bigint    | not null, indexed, foreign key |                
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
