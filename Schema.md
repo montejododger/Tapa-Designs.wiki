@@ -60,10 +60,10 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
+| `user_id`         | bigint    | not null, indexed, foreign key |  
+| `product_id`      | bigint    | not null, indexed, foreign key |     
 | `body`            | text      | not null                       |
 | `rating`          | int       | not null                       |
-| `product_id`      | bigint    | not null, indexed, foreign key |                
-| `user_id`         | bigint    | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
