@@ -26,7 +26,7 @@
 | `description`        | string    | not null                       |
 | `price`              | float     | not null                       |
 | `category`           | string    | not null                       |
-| `style_code`         | int       | not null indexed, unique       | ? should this be letters or number or both
+| `style_code`         | string    | not null indexed, unique       | ? should this be letters or number or both
 | `rating`             | integer   | not null                       |
 | `size_fit`           | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
@@ -58,13 +58,13 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
 | `body`            | text      | not null                       |
-| `rating`          | integer   | not null                       |
+| `rating`          | int       | not null                       |
 | `product_id`      | bigint    | not null, indexed, foreign key |                
-| `author_id`       | bigint    | not null, indexed, foreign key |             
+| `user_id`         | bigint    | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `belongs_to` - `author` // user  
++ `belongs_to` - `user`
 + `belongs_to` - `product`  
 + `author_id` references `users`
 + `product_id` references `product`
