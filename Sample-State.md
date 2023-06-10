@@ -1,3 +1,5 @@
+```js
+
 entities: {
     users: {
         1: {
@@ -123,3 +125,4 @@ entities: {
         currentUser: 1
     }
 }
+```
