@@ -10,8 +10,7 @@
   + ProductIndex
 + /product/:productId
   + ProductShow
-+ /products/:reviewId/edit
-  + ReviewId
+  + ProductReview
 + /cart
   + CartShow
   + CartIndex
