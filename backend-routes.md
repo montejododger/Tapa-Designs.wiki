@@ -1,0 +1,20 @@
+/ Splash
+/login
+SessionForm
+/signup
+SessionForm
+/feed
+ProductIndex
+ProductIndexItem
+/users/:userId
+ProfileComponent
+FavoritedProductIndex
+FavoritedProductIndexItem
+/product/:productId
+ProductShow
+/products/:reviewId/edit
+ReviewId
+/cart
+CartShow
+CartIndex
+CartIndexItem
