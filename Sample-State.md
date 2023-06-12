@@ -72,7 +72,7 @@ entities: {
         3: {
             id: 3,
             name: "SUN HAT",
-            category: 'UniSex'
+            category: 'Accessory'
             size_fit: 'Universal'
             description: 
                 [
