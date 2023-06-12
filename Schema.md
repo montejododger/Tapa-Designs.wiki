@@ -4,7 +4,7 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-| `username`        | string    | not null, indexed, unique |
+| `name`            | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
@@ -53,8 +53,8 @@
 + `index` on `product_id`
 + `belongs_to` - `user`  
 + `belongs_to` - `product`  
-+ `user_id` references `users` `foreign_key`
-+ `product_id` references `products` `foreign_key`
++ `user_id` references `users_id` `foreign_key`
++ `product_id` references `products_id` `foreign_key`
 
 
 ## `reviews` `JOIN`
@@ -72,8 +72,8 @@
 + `index` on `product_id`
 + `belongs_to` - `user`
 + `belongs_to` - `product`  
-+ `user_id` references `users` `foreign_key`
-+ `product_id` references `products` `foreign_key`
++ `user_id` references `users_id` `foreign_key`
++ `product_id` references `products_id` `foreign_key`
 
 ## `favorites` `JOIN`
 | column name       | data type | details                        |
@@ -88,5 +88,5 @@
 + `index` on `product_id`
 + `belongs_to` - `product`  
 + `belongs_to` - `user`  
-+ `user_id` references `users` `foreign_key`
-+ `product_id` references `product` `foreign_key`
++ `user_id` references `users_id` `foreign_key`
++ `product_id` references `product_id` `foreign_key`
