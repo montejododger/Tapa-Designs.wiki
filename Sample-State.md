@@ -19,7 +19,7 @@ entities: {
         },
     },
 
-//// not sure about this. Would i just have this under products and then filer or have a whole other table of some nature?
+//// not sure about this. Would i just have this under products and then filter or have a whole other table of some nature?
     categories: {
         1: {
             id: 1,
