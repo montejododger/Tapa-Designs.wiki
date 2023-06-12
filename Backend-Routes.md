@@ -4,13 +4,10 @@
   + SessionForm
 + /signup
   + SessionForm
-+ /feed -- NOT SURE I NEED THIS
-  + ProductIndex
-  + ProductIndexItem
 + /users/:userId
-  + ProfileComponent
-  + FavoritedProductIndex // this would be bonus
-  + FavoritedProductIndexItem // this would be bonus
+  + Profile
++ /products
+  + ProductIndex
 + /product/:productId
   + ProductShow
 + /products/:reviewId/edit
