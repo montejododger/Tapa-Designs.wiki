@@ -4,76 +4,87 @@ entities: {
     users: {
         1: {
             id: 1,
-            name: "Billy Phan",
-            email: "billy.phan4@gamil.com",
+            name: "Paulo P",
+            email: "pauloP@gmail.com",
         },
         2: {
             id: 2,
-            name: "Bob Dole",
-            email: "BobDole714@gamil.com",
+            name: "Chris C",
+            email: ChrisC@gamil.com",
         },
         3: {
             id: 3,
-            name: "John Doe",
-            email: "mysteryman@yahoo.com",
+            name: "Mike M",
+            email: "MikeM@yahoo.com",
         },
     },
+
+//// not sure about this. Would i just have this under products and then filer or have a whole other table of some nature?
     categories: {
         1: {
             id: 1,
-            name: 'Home and Furniture',
+            name: 'Mens',
         },
         2: {
             id:2,
-            name: 'Snacks and Grocery',
+            name: 'Womens',
         },
         3: {
             id:3,
-            name: 'Toys'
+            name: 'Accessories'
         }
     },
+
+/////////////////////////////////////////////////////
     products: {
         1: {
             id: 1,
-            title: "Fidget Activity Mat",
-            bulllet: 
+            name: "Wind Breaker Jacket",
+            category: 'Mens'
+            size_fit: 'L'
+            description: 
                 [
-                    "designed to give better mobility", 
+                    "4-way stretch with DWR finish", 
                     "soft and warm",
-                    "unique design", 
-                    "perfect gift idea for people with dementia", 
-                    "bright colors and several activity"
+                    "Bonded zippers", 
+                    "Side hand pockets, zippered front pockets, zippered chest pocket"
                 ],
             description: "This should be no more than 300 characters long",
-            price: 45.00,
-            quantity: 50 
+            price: 95.00,
+            style_code: '13412dd112' 
         },
         2: {
             id: 2,
-            title: "Pour Over Coffee Filter Steel",
-            bulllet: 
+            name: "Wind Breaker Jacket",
+            category: 'Womens'
+            size_fit: 'S'
+            description: 
                 [
-                    "Made out of stainless steel", 
-                    "No filter paper needed",
+                    "30+ UPF rating", 
+                    "Front hand pockets (one zippered)",
+                    "Bonded zippers", 
+                    "PackFast™ Packing Band"
                 ],
-            description: "Enjoy a good cup of coffee that is environment friendly",
-            price: 13.99,
-            quantity: 12 
+            description: "This should be no more than 300 characters long",
+            price: 45.00,
+            style_code: '13412cccs12' 
         },
         3: {
             id: 3,
-            title: "Sora from Kingdom Hearts Action Figure",
-            bulllet: 
+            name: "SUN HAT",
+            category: 'UniSex'
+            size_fit: 'Universal'
+            description: 
                 [
-                    "Comes with the keyblade", 
-                    "Not suitable for children under 3",
-                    "1 year warranty", 
-                    "Other accessories not included",
-                    "Collectors item"
+                    "Lightweight", 
+                    "Unstructured 3-panel with 2.75" brim",
+                    "Removable paracord chin strap with cord lock", 
+                    "Bungee adjustment with cord lock at headband
+"
                 ],
-            description: "People say he is overpowered in Super Smash Bros",
-            price: 64.99,
-            quantity: 2 
+            description: "This should be no more than 300 characters long",
+            price: 35.00,
+            style_code: '13412d3ZAQQ' 
         },
     },
     cartItems: {
@@ -83,12 +94,12 @@ entities: {
             userId: 1,
         },
         2: {
-            quantity: 12,
+            quantity: 1,
             productId: 2,
             userId: 2,
         },
         3: {
-            quantity: 2,
+            quantity: 5,
             productId: 1,
             userId: 3,
         },
@@ -97,20 +108,20 @@ entities: {
         1: {
             userId: 1,
             productId: 2,
-            rating: 4.5,
-            comment: "This is the best item I've sever used.  I would give it a 10 if I could",
+            rating: 5,
+            body: "Great Item, I would give it a 10 if I could",
         },
         2: {
             userId: 2,
             productId: 6,
-            rating: 3,
-            comment: "Product did its job, but it was a bit on the pricier side"
+            rating: 1,
+            body: "Item broke after single use, wouldn't recommend"
         },
         3: {
             userId: 5,
             productId: 10,
-            rating: 1.3,
-            comment: "This product broke after 1 use.  I would not recommend this product to anyone",
+            rating: 2,
+            body: "Nothing great, nothing bad",
         },
     },
     ui: {
