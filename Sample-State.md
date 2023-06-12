@@ -55,7 +55,7 @@ entities: {
         },
         2: {
             id: 2,
-            name: "Wind Breaker Jacket",
+            name: "Turtle Shell Jacket",
             category: 'Womens'
             size_fit: 'S'
             description: 
@@ -77,7 +77,7 @@ entities: {
             description: 
                 [
                     "Lightweight", 
-                    "Unstructured 3-panel with 2.75" brim",
+                    "Unstructured 3-panel with 2.75 brim",
                     "Removable paracord chin strap with cord lock", 
                     "Bungee adjustment with cord lock at headband
 "
