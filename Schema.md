@@ -62,7 +62,8 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
 | `user_id`         | bigint    | not null, indexed, foreign key |  
-| `product_id`      | bigint    | not null, indexed, foreign key |     
+| `product_id`      | bigint    | not null, indexed, foreign key |
+| `title`           | text      | not null                       |     
 | `body`            | text      | not null                       |
 | `rating`          | int       | not null                       |
 | `created_at`      | datetime  | not null                       |
