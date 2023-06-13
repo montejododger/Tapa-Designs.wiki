@@ -24,7 +24,7 @@
 + `POST /api/cart/:id/items` - add item to cart
 + `GET /api/cart/:id/items` - get all items in a specific cart
 + `PATCH /api/cart/:id/items/:item_id` - update a specific item in the cart
-+ `DELETE /api/cart/:id` - delete a specific item from the cart
++ `DELETE /api/cart/:id/items/:items_id` - delete a specific item from the cart
 
 ## reviews
 + `POST /api/reviews` - post a new review
