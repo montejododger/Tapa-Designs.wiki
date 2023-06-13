@@ -1,5 +1,6 @@
 
-+ / Splash
++ / 
+  + Splash
 + /login
   + SessionForm
 + /signup
