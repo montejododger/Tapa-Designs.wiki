@@ -4,7 +4,8 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-| `name`            | string    | not null, indexed, unique |
+| `firstName`       | string    | not null                  |
+| `lastName`        | string    | not null                 | 
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
