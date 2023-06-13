@@ -15,7 +15,7 @@
 
 + `index` on `email, unique: true`
 + `index` on `session_token, unique: true`
-+ `has_many` - `cart_items`
++ `has_many` - `carts`
 + `has_many` - `reviews`
 + `has_many` - `favorites`
   
