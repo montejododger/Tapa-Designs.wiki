@@ -1,5 +1,5 @@
 ## root
-+ GET / - StaticPagesController#root
++ GET / - StaticPagesController # root
 ## users
 + POST /api/users - create new user
 + GET /api/users/:id - get current user account information
@@ -8,13 +8,13 @@
 ## session
 + POST /api/session - login
 + DELETE /api/session - logout
-## products
+## products // I need guidance with this since I don't have a category table but a category column
 + GET /api/products/:id - view specific product category
-+ GET /api/category/:id - returns specific category
++ GET /api/category/:id - returns specific category // delete?
 ## reviews
-+ POST /api/reviews - post review
-+ PATCH /api/reviews/:id - update review
-+ DELETE /api/reviews/:id - delete review
++ POST /api/reviews - post a new review
++ PATCH /api/reviews/:id - update a review
++ DELETE /api/reviews/:id - delete a review
 ## cart
 + POST /api/cart - add item to cart
 + GET /api/cart/:id - get users cart
