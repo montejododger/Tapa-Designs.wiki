@@ -37,19 +37,33 @@
 + `has_many` - `reviews`
 + `has_many` - `cart_items`
 
+## `carts` `JOIN`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | bigint    | not null, primary key          |
+| `user_id`         | bigint    | not null, indexed, foreign key |      
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `index` on `user_id`
++ `belongs_to` - `user`
++ `has_many` - `cart_items`
++ `user_id` references `users_id` `foreign_key`
+
+
   
 ## `cart_items` `JOIN`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | bigint    | not null, primary key          |
-| `user_id`         | bigint    | not null, indexed, foreign key | 
+| `cart_id`         | bigint    | not null, indexed, foreign key | 
 | `product_id`      | bigint    | not null, indexed, foreign key |
 | `quantity`        | int       | not null                       |
 | `options`         | string    | not null                       |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `index` on `user_id`
++ `index` on `cart_id`
 + `index` on `product_id`
 + `belongs_to` - `user`  
 + `belongs_to` - `product`  
