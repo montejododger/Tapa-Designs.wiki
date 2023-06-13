@@ -1,18 +1,28 @@
 
 + / 
   + Splash
+
 + /login
-  + SessionForm
+  + SessionForm(login)
+
 + /signup
-  + SessionForm
+  + SessionForm(Signup)
+
 + /users/:userId
-  + Profile
+  + Show the profile of a user
+
++ /users/:userId/edit
+  + edit a users profile
+
 + /products
-  + ProductIndex
+  +  Display a list of all products
+
 + /product/:productId
   + ProductShow
   + ProductReview
-+ /cart
+
++ /cart/:cartId 
   + CartShow
-  + CartIndex
-  + CartIndexItem
+
++ /checkout
+  + A checkout page to review and enter payments/shipping details
