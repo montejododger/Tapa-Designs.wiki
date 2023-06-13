@@ -6,6 +6,7 @@
 + `PATCH /api/users/:id` - update user account
 + `DELETE /api/users/:id` - delete account
 ## session
++ `GET /api/session` - restore session
 + `POST /api/session` - login
 + `DELETE /api/session` - logout
 ## products 
