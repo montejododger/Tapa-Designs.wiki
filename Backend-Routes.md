@@ -18,7 +18,7 @@
 
 ## cart
 + `GET /api/cart/:id` - get users cart
-+ `DELETE /api/cart/:id` - delete items in cart
++ `DELETE /api/cart/:id` - delete specific cart
 
 ## cart_items
 + `POST /api/cart/:id/items` - add item to cart
