@@ -66,9 +66,9 @@
 
 + `index` on `cart_id`
 + `index` on `product_id`
-+ `belongs_to` - `user`  
-+ `belongs_to` - `product`  
-+ `user_id` references `users_id` `foreign_key`
++ `belongs_to` - `carts`  
++ `belongs_to` - `products`  
++ `user_id` references `carts_id` `foreign_key`
 + `product_id` references `products_id` `foreign_key`
 
 
