@@ -13,6 +13,6 @@ This will be clone of TOPODESIGNS.COM.  An e-commerce site that caters to the ur
 + [Feature List](feature-list)
 + [Schema](schema)
 + [Sample State](sample-state)
-+ [Frontend routes and components](frontend-routes)
++ [Frontend Routes / Components](Frontend-Routes)
 + [Backend routes](backend-routes)
 
