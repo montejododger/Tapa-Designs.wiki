@@ -2,31 +2,28 @@
 + `GET /` - StaticPagesController # root
 
 ## users
-+ `POST /api/users` - create new user
++ `POST /api/users/` - create new user
 + `GET /api/users/:id` - get current user account information
 + `PATCH /api/users/:id` - update user account
 + `DELETE /api/users/:id` - delete account
 
 ## session
-+ `GET /api/session` - restore session
-+ `POST /api/session` - login
-+ `DELETE /api/session` - logout
++ `GET /api/session/` - restore session
++ `POST /api/session/` - login
++ `DELETE /api/session/` - logout
 
 ## products 
-+ `GET /api/products` - access all products
++ `GET /api/products/` - access all products
++ `GET /api/products/searchresult` - returns search results
 + `GET /api/products/:id` - get a specific products information
 
-## cart
-+ `GET /api/cart/:id` - get users cart
-+ `DELETE /api/cart/:id` - delete specific cart
-
 ## cart_items
-+ `POST /api/cart/:id/items` - add item to cart
-+ `GET /api/cart/:id/items` - get all items in a specific cart
-+ `PATCH /api/cart/:id/items/:item_id` - update a specific item in the cart
-+ `DELETE /api/cart/:id/items/:items_id` - delete a specific item from the cart
++ `GET /api/cart_items/` - view a cart
++ `POST /api/cart_items/` - add item to cart
++ `PATCH /api/cart_items/:id` - update a specific item in the cart
++ `DELETE /api/cart_items/:id` - delete a specific item from the cart
 
 ## reviews
-+ `POST /api/reviews` - post a new review
-+ `PATCH /api/reviews/:id` - update a review
-+ `DELETE /api/reviews/:id` - delete a review
++ `POST /api/reviews/` - post a new review
++ `PATCH /api/reviews/:id` - update a specific review
++ `DELETE /api/reviews/:id` - delete a specific review
