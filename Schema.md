@@ -4,8 +4,8 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | bigint    | not null, primary key     |
-| `first_name`       | string    | not null                  |
-| `last_name`        | string    | not null                 | 
+| `first_name`      | string    | not null                  |
+| `last_name`       | string    | not null                  | 
 | `email`           | string    | not null, indexed, unique |         
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
@@ -16,7 +16,7 @@
 
 + `index` on `email, unique: true`
 + `index` on `session_token, unique: true`
-+ `has_many` - `carts`
++ `has_many` - `cart_items`
 + `has_many` - `reviews`
 + `has_many` - `favorites`
   
@@ -65,9 +65,9 @@
 
 + `index` on `cart_id`
 + `index` on `product_id`
-+ `belongs_to` - `carts`  
++ `belongs_to` - `User`  
 + `belongs_to` - `products`  
-+ `user_id` references `carts_id` `foreign_key`
++ `user_id` references `user_id` `foreign_key`
 + `product_id` references `products_id` `foreign_key`
 
 
