@@ -36,21 +36,6 @@
 + `index` on `style_code, unique: true`
 + `has_many` - `reviews`
 + `has_many` - `cart_items`
-
-## `carts` `JOIN`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | bigint    | not null, primary key          |
-| `user_id`         | bigint    | not null, indexed, foreign key |      
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-+ `index` on `user_id`
-+ `belongs_to` - `user`
-+ `has_many` - `cart_items`
-+ `user_id` references `users_id` `foreign_key`
-
-
   
 ## `cart_items` `JOIN`
 | column name       | data type | details                        |
