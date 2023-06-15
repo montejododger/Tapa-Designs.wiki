@@ -8,16 +8,16 @@
 + `/signup`
   + SessionForm(Signup)
 
-+ `/users/:id`
++ `/users/:userId`
   + UserShow
 
-+ `/users/:id/edit`
++ `/users/:userId/edit`
   + UserEdit
 
 + `/products`
   +  ProductsIndex
 
-+ `/products/:id`
++ `/products/:productsId`
   + ProductShow
   + ProductReview
 
