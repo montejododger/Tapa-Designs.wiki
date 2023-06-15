@@ -9,26 +9,28 @@ Tapa Design, a Topo Design clone, is an e-commerce website.  At Tapa Designs, we
   + Users can use a demo login to try the site
   + Users can't use certain features without logging in(aka: leave a review, or edit a review
 
-### 3. Product (06/19, 3 days)
+### 3. Products (06/19, 3 days)
   + Users can view products by category
   + Logged-in users can add products to cart and checkout
   + Each product has a show page
 
-### 4. Cart Items (06/xx, x days)
+### 4. Reviews (06/22, 3 days)
+   + Logged in users can create reviews
+   + Logged in users can edit / delete existing their own reviews
+   + Logged in users can view their own Reviews.
+   + Users can view Reviews made by other users.
+
+### 5. Cart Items (06/xx, x days)
    + Logged in users can create a Cart.
    + Logged in users can add to and remove products from their Cart.
    + Logged in users can increase and decrease the quantity of products in their Cart.
    + Logged in users can view their own Cart.
 
-### 5. Search Items (06/27, 1.5 days)
+### 6. Search Items (06/27, 1.5 days)
    + Users can search for items through text to see results for that item
    + Users can see suggested products that match the search input
 
-### 6. Reviews (06/22, 3 days)
-   + Logged in users can create reviews
-   + Logged in users can edit / delete existing their own reviews
-   + Logged in users can view their own Reviews.
-   + Users can view Reviews made by other users.
+
 
 ### 7. Production README (04/13, 0.5 days)
 
