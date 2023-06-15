@@ -1,7 +1,8 @@
 ```js
 
-entities: {
-    users: {
+{
+   entities: {
+     users: {
         1: {
             id: 1,
             name: "Paulo P",
@@ -10,38 +11,20 @@ entities: {
         2: {
             id: 2,
             name: "Chris C",
-            email: ChrisC@gamil.com",
+            email: "ChrisC@gamil.com",
         },
         3: {
             id: 3,
             name: "Mike M",
             email: "MikeM@yahoo.com",
-        },
-    },
-
-//// not sure about this. Would i just have this under products and then filter or have a whole other table of some nature?
-    categories: {
-        1: {
-            id: 1,
-            name: 'Mens',
-        },
-        2: {
-            id:2,
-            name: 'Womens',
-        },
-        3: {
-            id:3,
-            name: 'Accessories'
         }
     },
-
-/////////////////////////////////////////////////////
     products: {
         1: {
             id: 1,
             name: "Wind Breaker Jacket",
-            category: 'Mens'
-            size_fit: 'L'
+            category: 'Mens',
+            size_fit: 'L',
             description: 
                 [
                     "4-way stretch with DWR finish", 
@@ -56,8 +39,8 @@ entities: {
         2: {
             id: 2,
             name: "Turtle Shell Jacket",
-            category: 'Womens'
-            size_fit: 'S'
+            category: 'Womens',
+            size_fit: 'S',
             description: 
                 [
                     "30+ UPF rating", 
@@ -72,8 +55,8 @@ entities: {
         3: {
             id: 3,
             name: "SUN HAT",
-            category: 'Accessory'
-            size_fit: 'Universal'
+            category: 'Accessory',
+            size_fit: 'Universal',
             description: 
                 [
                     "Lightweight", 
@@ -125,15 +108,15 @@ entities: {
         },
     },
     ui: {
-        loading: true/false
+        loading: true/false,
+        modal: true/false
     },
     errors: {
         login: ["Incorrect credentials"],
-        reviewSubmit: ["Please enter a valid review"],
-        signup: ["Please try again, invalid username/password"]
+        signup: ["Please try again, invalid email/password"],
+        reviewSubmit: ["Please enter a valid review"]
     },
-    session: { 
-        currentUser: 1
-    }
-}
+    session: { currentUserId: 7 }
+   }
+
 ```
