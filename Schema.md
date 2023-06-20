@@ -27,13 +27,13 @@
 | `name`               | string    | not null                       |
 | `description`        | string    | not null                       |
 | `price`              | float     | not null                       |
-| `category`           | string    | not null                       |
-| `style`         | string    | not null indexed, unique       |
-| `size`           | string    | not null                       |
+| `category`           | string    | not null indexed, unique       |
+| `color`              | string    | not null                       |
+| `size`               | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `index` on `style_code, unique: true`
++ `index` on `category, unique: true`
 + `has_many` - `reviews`
 + `has_many` - `cart_items`
   
