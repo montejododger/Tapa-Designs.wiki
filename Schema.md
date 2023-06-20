@@ -28,8 +28,8 @@
 | `description`        | string    | not null                       |
 | `price`              | float     | not null                       |
 | `category`           | string    | not null                       |
-| `style_code`         | string    | not null indexed, unique       |
-| `size_fit`           | string    | not null                       |
+| `style`         | string    | not null indexed, unique       |
+| `size`           | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
